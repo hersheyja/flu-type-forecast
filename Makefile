@@ -1,6 +1,6 @@
 PYTHON ?= python3
 
-.PHONY: all install clean-data features model plots
+.PHONY: all install clean-data features model plots test
 
 all: install clean-data features model plots
 
@@ -18,3 +18,6 @@ model:
 
 plots:
 	$(PYTHON) src/plots.py
+
+test:
+	$(PYTHON) tests/test_pipeline.py
