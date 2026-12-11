@@ -1,6 +1,6 @@
 # Flu Type Forecast
 
-**Video:** :https://www.youtube.com/watch?v=jORWWQi6ZaE
+**Video:** https://www.youtube.com/watch?v=jORWWQi6ZaE
 
 Hershey Jamla  
 CS 506 Final Project, Fall 2026
